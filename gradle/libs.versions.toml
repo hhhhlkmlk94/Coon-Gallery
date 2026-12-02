@@ -7,6 +7,7 @@ jacksonAnnotations = "2.23"
 jacksonDatabind = "2.23.0"
 jacksonModuleKotlin = "2.23.0"
 javaAndroidWebsocketClient = "2.0.2"
+junit = "4.13.2"
 appcompat = "1.8.0"
 lifecycleLivedataKtx = "2.11.1"
 material = "1.14.0"
@@ -33,6 +34,7 @@ jackson-annotations = { module = "com.fasterxml.jackson.core:jackson-annotations
 jackson-databind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jacksonDatabind" }
 jackson-module-kotlin = { module = "com.fasterxml.jackson.module:jackson-module-kotlin", version.ref = "jacksonModuleKotlin" }
 java-android-websocket-client = { module = "dev.gustavoavila:java-android-websocket-client", version.ref = "javaAndroidWebsocketClient" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
 appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
 lifecycle-livedata-ktx = { module = "androidx.lifecycle:lifecycle-livedata-ktx", version.ref = "lifecycleLivedataKtx" }
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }

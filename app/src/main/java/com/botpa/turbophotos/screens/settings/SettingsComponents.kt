@@ -148,7 +148,7 @@ fun LinkItem(
                 IconButton(
                     onClick = { onChooseAlbum(index) },
                     painter = painterResource(R.drawable.icon_storage_folder),
-                    contentDescription = "Select album folder"
+                    contentDescription = stringResource(R.string.settings_metadata_links_select_album)
                 )
 
                 //Name
@@ -179,7 +179,7 @@ fun LinkItem(
                 IconButton(
                     onClick = { onChooseMetadata(index, link) },
                     painter = painterResource(R.drawable.icon_storage_file),
-                    contentDescription = "Select metadata file"
+                    contentDescription = stringResource(R.string.settings_metadata_links_select_metadata)
                 )
 
                 //Name
@@ -210,7 +210,7 @@ fun LinkItem(
                 enabled = (index != 0),
                 shape = RoundedCornerShape(8.dp),
                 painter = painterResource(R.drawable.icon_arrow_up),
-                contentDescription = "Move link up",
+                contentDescription = stringResource(R.string.settings_metadata_links_move_up),
                 modifier = Modifier
                     .weight(1.0f)
             )
@@ -220,7 +220,7 @@ fun LinkItem(
                 onClick = { onDelete(index) },
                 shape = RoundedCornerShape(8.dp),
                 painter = painterResource(R.drawable.icon_clear),
-                contentDescription = "Delete link",
+                contentDescription = stringResource(R.string.settings_metadata_links_delete),
                 modifier = Modifier
                     .weight(1.0f)
             )
@@ -230,7 +230,7 @@ fun LinkItem(
                 enabled = (index != Link.links.size - 1),
                 shape = RoundedCornerShape(8.dp),
                 painter = painterResource(R.drawable.icon_arrow_down),
-                contentDescription = "Move link down",
+                contentDescription = stringResource(R.string.settings_metadata_links_move_down),
                 modifier = Modifier
                     .weight(1.0f)
             )

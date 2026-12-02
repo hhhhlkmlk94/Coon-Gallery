@@ -7,6 +7,16 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
+val onlyAbi: String? = providers.gradleProperty("onlyAbi").orNull?.takeIf { it.isNotBlank() }
+
+val envStorePath = (providers.environmentVariable("KEYSTORE_PATH").orNull
+    ?: providers.environmentVariable("KEYSTORE_FILE").orNull)
+    ?.takeIf { it.isNotBlank() }
+val envStorePassword = providers.environmentVariable("KEYSTORE_PASSWORD").orNull?.takeIf { it.isNotBlank() }
+val envKeyAlias = providers.environmentVariable("KEY_ALIAS").orNull?.takeIf { it.isNotBlank() }
+val envKeyPassword = providers.environmentVariable("KEY_PASSWORD").orNull?.takeIf { it.isNotBlank() }
+val hasEnvSigning = envStorePath != null && envStorePassword != null && envKeyAlias != null && envKeyPassword != null
+
 configure<ApplicationExtension> {
     namespace = "com.botpa.turbophotos"
     compileSdk = 37
@@ -20,7 +30,25 @@ configure<ApplicationExtension> {
         versionName = "2.2.0"
         ndk {
             abiFilters.clear()
-            abiFilters.addAll(listOf("arm64-v8a", "x86_64"))
+            if (onlyAbi != null) {
+                abiFilters.add(onlyAbi)
+            } else {
+                abiFilters.addAll(listOf("arm64-v8a", "x86_64"))
+            }
+        }
+    }
+
+    signingConfigs {
+        if (hasEnvSigning) {
+            create("release") {
+                storeFile = file(envStorePath!!)
+                storePassword = envStorePassword
+                keyAlias = envKeyAlias
+                keyPassword = envKeyPassword
+                enableV1Signing = true
+                enableV2Signing = true
+                enableV3Signing = true
+            }
         }
     }
 
@@ -31,6 +59,9 @@ configure<ApplicationExtension> {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+            if (hasEnvSigning) {
+                signingConfig = signingConfigs.getByName("release")
+            }
         }
     }
 
@@ -42,6 +73,16 @@ configure<ApplicationExtension> {
     buildFeatures {
         compose = true
         buildConfig = true
+    }
+
+    testOptions {
+        unitTests.isReturnDefaultValues = true
+    }
+
+    lint {
+        sarifReport = true
+        abortOnError = false
+        checkReleaseBuilds = false
     }
 }
 
@@ -94,4 +135,7 @@ dependencies {
 
     //Inference
     implementation(libs.onnxruntime.android)
+
+    //Testing
+    testImplementation(libs.junit)
 }

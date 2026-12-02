@@ -70,7 +70,7 @@
             android:configChanges="orientation|screenSize|screenLayout"
             android:supportsPictureInPicture="true">
             <intent-filter
-                android:label="Image Viewer">
+                android:label="@string/viewer_title">
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
@@ -86,14 +86,14 @@
             android:configChanges="orientation|screenSize|screenLayout"
             android:supportsPictureInPicture="true">
             <intent-filter
-                android:label="Video Player">
+                android:label="@string/video_title">
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:mimeType="video/*" />
             </intent-filter>
             <intent-filter
-                android:label="Video Player">
+                android:label="@string/video_title">
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE" />

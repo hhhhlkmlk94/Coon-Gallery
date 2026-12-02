@@ -1,6 +1,7 @@
 package com.botpa.turbophotos.gallery
 
 import android.content.Context
+import com.botpa.turbophotos.R
 import java.io.BufferedReader
 import java.io.InputStreamReader
 import java.util.Locale
@@ -32,9 +33,11 @@ class LocalGeocoder(context: Context) {
         }
     }
 
-    private val cities: List<CityRecord> by lazy { loadCitiesFromAssets(context) }
+    private val appContext = context.applicationContext
 
-    private val admin1Names: Map<String, String> by lazy { loadAdmin1Map(context.applicationContext) }
+    private val cities: List<CityRecord> by lazy { loadCitiesFromAssets(appContext) }
+
+    private val admin1Names: Map<String, String> by lazy { loadAdmin1Map(appContext) }
 
     //Info
     private fun loadCitiesFromAssets(context: Context): List<CityRecord> {
@@ -93,7 +96,7 @@ class LocalGeocoder(context: Context) {
 
     //Actions
     fun getLocationLabel(lat: Double, lng: Double, maxCityDistanceKm: Double = 30.0): String {
-        if (cities.isEmpty()) return "Unknown Location"
+        if (cities.isEmpty()) return appContext.getString(R.string.drawer_properties_info_file_location_unknown)
 
         var nearestCity: CityRecord? = null
         var minDistanceKm = Double.MAX_VALUE
@@ -106,7 +109,7 @@ class LocalGeocoder(context: Context) {
             }
         }
 
-        val city = nearestCity ?: return "Unknown Location"
+        val city = nearestCity ?: return appContext.getString(R.string.drawer_properties_info_file_location_unknown)
         val countryName = getCountryNameByCode(city.countryCode)
 
         // Lookup the region (e.g., "ES.29" -> "Madrid")

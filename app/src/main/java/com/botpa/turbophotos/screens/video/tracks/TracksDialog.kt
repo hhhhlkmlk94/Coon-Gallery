@@ -27,7 +27,7 @@ class TracksDialog(context: Context, tracks: List<TrackInfo>, private val title:
         //Init dialog
         return builder
             .setTitle(title)
-            .setNegativeButton("Cancel", null)
+            .setNegativeButton(R.string.dialog_cancel, null)
     }
 
     override fun initListeners() {

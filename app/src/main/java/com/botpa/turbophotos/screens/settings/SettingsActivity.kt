@@ -500,7 +500,7 @@ class SettingsActivity : AppCompatActivity() {
                                 ) {
                                     Image(
                                         painter = painterResource(R.drawable.icon_open),
-                                        contentDescription = "Portfolio",
+                                        contentDescription = stringResource(R.string.settings_app_about_developer_title),
                                         contentScale = ContentScale.Fit,
                                         colorFilter = ColorFilter.tint(MaterialTheme.colorScheme.onSurface),
                                         modifier = Modifier
@@ -522,7 +522,7 @@ class SettingsActivity : AppCompatActivity() {
                                 ) {
                                     Image(
                                         painter = painterResource(R.drawable.icon_open),
-                                        contentDescription = "GitHub",
+                                        contentDescription = stringResource(R.string.settings_app_about_repo_title),
                                         contentScale = ContentScale.Fit,
                                         colorFilter = ColorFilter.tint(MaterialTheme.colorScheme.onSurface),
                                         modifier = Modifier

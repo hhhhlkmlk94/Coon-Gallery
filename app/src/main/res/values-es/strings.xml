@@ -75,6 +75,9 @@
     <string name="album_search_hint">Buscar items</string>
     <string name="album_search_method">Método:</string>
     <!-- Screen: Video -->
+    <string name="video_title">Reproductor de video</string>
+    <string name="video_source_url">Video de URL</string>
+    <string name="video_source_uri">Video de URI</string>
     <string name="video_state_play">Reproducir</string>
     <string name="video_state_pause">Pausar</string>
     <string name="video_state_track">Pista %d</string>
@@ -83,8 +86,10 @@
     <string name="video_option_speed">Velocidad</string>
     <string name="video_option_subtitles">Pista de subtitulos</string>
     <string name="video_option_audio">Pista de audio</string>
+    <string name="video_notification_channel_name">Reproductor de video</string>
     <string name="video_notification_channel_description">Aparece cuando el reproductor de video está activo.</string>
     <!-- Screen: Viewer -->
+    <string name="viewer_title">Visor de imágenes</string>
     <string name="viewer_option_properties">Propiedades</string>
     <!-- Screen: Settings -->
     <string name="settings_title">Ajustes</string>
@@ -154,6 +159,11 @@
     <string name="settings_metadata_links_item_name_empty">Vínculo #%d</string>
     <string name="settings_metadata_links_placeholder_album">Carpeta del álbum</string>
     <string name="settings_metadata_links_placeholder_metadata">Archivo de metadatos</string>
+    <string name="settings_metadata_links_select_album">Seleccionar carpeta del álbum</string>
+    <string name="settings_metadata_links_select_metadata">Seleccionar archivo de metadatos</string>
+    <string name="settings_metadata_links_move_up">Subir vínculo</string>
+    <string name="settings_metadata_links_delete">Eliminar vínculo</string>
+    <string name="settings_metadata_links_move_down">Bajar vínculo</string>
     <string name="settings_home_grid_title">Grid de elementos</string>
     <string name="settings_home_grid_row_title">Elementos por fila · %d</string>
     <string name="settings_home_grid_row_description">La cantidad de álbumes que se muestran por fila en la pantalla principal.</string>
@@ -205,6 +215,7 @@
     <string name="sync_connect_action_connect">Conectarse</string>
     <string name="sync_users_title">Usuarios</string>
     <string name="sync_users_message_empty">No hay usuarios guardados.</string>
+    <string name="sync_users_delete">Eliminar usuario</string>
     <string name="sync_logs_action_disconnect">Disconnect</string>
     <string name="sync_logs_started">Servicio iniciado</string>
     <string name="sync_logs_status_offline">Desconectado</string>
@@ -222,6 +233,7 @@
     <string name="sync_logs_error_read_metadata_data">%s Error al leer datos de metadatos</string>
     <string name="sync_logs_error_read_item_data">%s Error al leer datos del elemento</string>
     <string name="sync_notification_content">El servicio de sincronización está activo.</string>
+    <string name="sync_notification_channel_name">Servicio de sincronización</string>
     <string name="sync_notification_channel_description">Aparece cuando el servicio de sincronización está activo.</string>
     <!-- Dialogs -->
     <string name="dialog_cancel">Cancelar</string>
@@ -294,6 +306,7 @@
     <string name="dialog_delete_message_multi">¿Seguro que quieres eliminar %d elementos permanentemente?</string>
     <string name="dialog_delete_confirm">Eliminar</string>
     <!-- Drawer: Properties -->
+    <string name="drawer_properties_info_empty">~ sin información</string>
     <string name="drawer_properties_info_file_title">Archivo</string>
     <string name="drawer_properties_info_file_name">Nombre</string>
     <string name="drawer_properties_info_file_path">Ruta</string>
@@ -302,6 +315,7 @@
     <string name="drawer_properties_info_file_resolution">Resolución</string>
     <string name="drawer_properties_info_file_location">Ubicación</string>
     <string name="drawer_properties_info_file_location_finding">Encontrando nombre de ubicación…</string>
+    <string name="drawer_properties_info_file_location_unknown">Ubicación desconocida</string>
     <string name="drawer_properties_info_camera_title">Cámara</string>
     <string name="drawer_properties_info_camera_brand">Marca</string>
     <string name="drawer_properties_info_camera_model">Modelo</string>

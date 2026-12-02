@@ -416,7 +416,7 @@ class SyncService : Service() {
         if (!isInit) notificationManager = getSystemService(NotificationManager::class.java)
 
         //Create notification channel
-        val channel = NotificationChannel(NOTIFICATION_CHANNEL_ID, NOTIFICATION_CHANNEL_NAME, NotificationManager.IMPORTANCE_LOW)
+        val channel = NotificationChannel(NOTIFICATION_CHANNEL_ID, getString(R.string.sync_notification_channel_name), NotificationManager.IMPORTANCE_LOW)
         channel.description = getString(R.string.sync_notification_channel_description)
         notificationManager.createNotificationChannel(channel)
 
@@ -540,7 +540,6 @@ class SyncService : Service() {
         //Notifications
         private const val NOTIFICATION_ID = 420
         private const val NOTIFICATION_CHANNEL_ID = "sync_service"
-        private const val NOTIFICATION_CHANNEL_NAME = "Sync service"
 
         //Files
         private const val MAX_PART_SIZE = 10000000

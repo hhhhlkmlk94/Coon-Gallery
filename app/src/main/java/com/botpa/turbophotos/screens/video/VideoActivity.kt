@@ -677,7 +677,7 @@ class VideoActivity : BaseActivity() {
         notificationManager = getSystemService(NOTIFICATION_SERVICE) as NotificationManager
 
         //Create notification channel
-        val channel = NotificationChannel(NOTIFICATION_CHANNEL_ID, NOTIFICATION_CHANNEL_NAME, NotificationManager.IMPORTANCE_LOW)
+        val channel = NotificationChannel(NOTIFICATION_CHANNEL_ID, getString(R.string.video_notification_channel_name), NotificationManager.IMPORTANCE_LOW)
         channel.description = getString(R.string.video_notification_channel_description)
         notificationManager.createNotificationChannel(channel)
 
@@ -732,7 +732,7 @@ class VideoActivity : BaseActivity() {
         var path = uri.path!!
 
         //Check if uri is a URL
-        if (path.startsWith("http://") || path.startsWith("https://")) return "URL video"
+        if (path.startsWith("http://") || path.startsWith("https://")) return getString(R.string.video_source_url)
 
         //Fix external files path
         if (path.startsWith("/external_files/")) path = path.replaceFirst("/external_files/", Orion.externalStorageDir)
@@ -746,7 +746,7 @@ class VideoActivity : BaseActivity() {
         if (file.exists()) return file.name
 
         //Couldn't find name
-        return "URI video"
+        return getString(R.string.video_source_uri)
     }
 
     private fun playMedia(uri: Uri, name: String) {
@@ -1017,7 +1017,6 @@ class VideoActivity : BaseActivity() {
         //Notifications
         private const val NOTIFICATION_ID = 111
         private const val NOTIFICATION_CHANNEL_ID = "video_player"
-        private const val NOTIFICATION_CHANNEL_NAME = "Video player"
         private const val NOTIFICATION_BROADCAST_ID = "video_player_notification_broadcast"
 
     }

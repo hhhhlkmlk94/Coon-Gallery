@@ -75,6 +75,9 @@
     <string name="album_search_hint">Search items</string>
     <string name="album_search_method">Method:</string>
     <!-- Screen: Video -->
+    <string name="video_title">Video Player</string>
+    <string name="video_source_url">URL video</string>
+    <string name="video_source_uri">URI video</string>
     <string name="video_state_play">Play</string>
     <string name="video_state_pause">Pause</string>
     <string name="video_state_track">Track %d</string>
@@ -83,8 +86,10 @@
     <string name="video_option_speed">Playback speed</string>
     <string name="video_option_subtitles">Subtitles track</string>
     <string name="video_option_audio">Audio track</string>
+    <string name="video_notification_channel_name">Video player</string>
     <string name="video_notification_channel_description">Appears when the video player is active.</string>
     <!-- Screen: Viewer -->
+    <string name="viewer_title">Image Viewer</string>
     <string name="viewer_option_properties">Properties</string>
     <!-- Screen: Settings -->
     <string name="settings_title">Settings</string>
@@ -154,6 +159,11 @@
     <string name="settings_metadata_links_item_name_empty">Link #%d</string>
     <string name="settings_metadata_links_placeholder_album">Album folder</string>
     <string name="settings_metadata_links_placeholder_metadata">Metadata file</string>
+    <string name="settings_metadata_links_select_album">Select album folder</string>
+    <string name="settings_metadata_links_select_metadata">Select metadata file</string>
+    <string name="settings_metadata_links_move_up">Move link up</string>
+    <string name="settings_metadata_links_delete">Delete link</string>
+    <string name="settings_metadata_links_move_down">Move link down</string>
     <string name="settings_home_grid_title">Items grid</string>
     <string name="settings_home_grid_row_title">Items per row · %d</string>
     <string name="settings_home_grid_row_description">The amount of albums to show per home screen row.</string>
@@ -205,6 +215,7 @@
     <string name="sync_connect_action_connect">Connect</string>
     <string name="sync_users_title">Users</string>
     <string name="sync_users_message_empty">There are no saved users.</string>
+    <string name="sync_users_delete">Delete user</string>
     <string name="sync_logs_action_disconnect">Disconnect</string>
     <string name="sync_logs_started">Service started</string>
     <string name="sync_logs_status_offline">Disconnected</string>
@@ -222,6 +233,7 @@
     <string name="sync_logs_error_read_metadata_data">%s Error reading metadata data</string>
     <string name="sync_logs_error_read_item_data">%s Error reading item data</string>
     <string name="sync_notification_content">The sync service is active.</string>
+    <string name="sync_notification_channel_name">Sync service</string>
     <string name="sync_notification_channel_description">Appears when the sync service is active.</string>
     <!-- Dialogs -->
     <string name="dialog_cancel">Cancel</string>
@@ -294,6 +306,7 @@
     <string name="dialog_delete_message_multi">Are you sure you want to permanently delete %d items?</string>
     <string name="dialog_delete_confirm">Delete</string>
     <!-- Drawer: Properties -->
+    <string name="drawer_properties_info_empty">~ no info</string>
     <string name="drawer_properties_info_file_title">File</string>
     <string name="drawer_properties_info_file_name">Name</string>
     <string name="drawer_properties_info_file_path">Path</string>
@@ -302,6 +315,7 @@
     <string name="drawer_properties_info_file_resolution">Resolution</string>
     <string name="drawer_properties_info_file_location">Location</string>
     <string name="drawer_properties_info_file_location_finding">Finding location name…</string>
+    <string name="drawer_properties_info_file_location_unknown">Unknown Location</string>
     <string name="drawer_properties_info_camera_title">Camera</string>
     <string name="drawer_properties_info_camera_brand">Brand</string>
     <string name="drawer_properties_info_camera_model">Model</string>

@@ -33,7 +33,7 @@
                 android:id="@+id/itemInfo"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="~ no info"
+                android:hint="@string/drawer_properties_info_empty"
                 android:textColor="?attr/colorOnSurface"
                 android:textColorHint="?attr/colorOnSurface"
                 android:textSize="14sp" />
