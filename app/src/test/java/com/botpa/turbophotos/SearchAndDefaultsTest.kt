@@ -44,7 +44,7 @@ class SearchAndDefaultsTest {
             isTrashed = false,
             isFavourite = true
         )
-        album.items.addAll(listOf(photo, video))
+        album.clearAndCopy(listOf(photo, video))
 
         val textMatches = SearchHelper.filterAlbumText(Orion.normalizeText("sunset"), album)
         assertEquals(listOf("sunset_beach_01.jpg"), textMatches.map { it.name })
