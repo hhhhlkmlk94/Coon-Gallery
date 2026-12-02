@@ -17,10 +17,10 @@ class SearchAndDefaultsTest {
 
     @Test
     fun storagePairs_keepExpectedDefaults() {
-        assertEquals(true, StoragePairs.APP_UPDATE_CHECK.default)
-        assertEquals(SortMethod.Date.name, StoragePairs.LIBRARY_SORT_METHOD.default)
-        assertEquals(SortDirection.Descending.name, StoragePairs.LIBRARY_SORT_DIRECTION.default)
-        assertEquals(SearchMethod.ContainsWords.name, StoragePairs.ALBUM_SEARCH_METHOD.default)
+        assertEquals(true, StoragePairs.APP_UPDATE_CHECK.value)
+        assertEquals(SortMethod.Date.name, StoragePairs.LIBRARY_SORT_METHOD.value)
+        assertEquals(SortDirection.Descending.name, StoragePairs.LIBRARY_SORT_DIRECTION.value)
+        assertEquals(SearchMethod.ContainsWords.name, StoragePairs.ALBUM_SEARCH_METHOD.value)
     }
 
     @Test

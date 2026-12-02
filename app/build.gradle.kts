@@ -80,7 +80,6 @@ configure<ApplicationExtension> {
     }
 
     lint {
-        sarifReport = true
         abortOnError = false
         checkReleaseBuilds = false
     }
